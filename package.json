@@ -6,19 +6,26 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "generate-migrate": "zenstack generate && npx prisma migrate dev"
   },
   "dependencies": {
+    "@prisma/client": "^6.19.3",
+    "@zenstackhq/runtime": "2.22.3",
+    "@zenstackhq/server": "^2.22.3",
     "next": "16.2.7",
     "react": "19.2.4",
     "react-dom": "19.2.4"
   },
   "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.7",
-    "typescript": "^5"
+    "prisma": "^6.19.3",
+    "typescript": "^5",
+    "zenstack": "2.22.3"
   }
 }
