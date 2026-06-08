@@ -1,5 +1,5 @@
-import { PrismaClient } from "@prisma/client";
-import { enhance } from "@zenstackhq/runtime";
+import { PrismaClient } from "../../generated/prisma/client";
+import { enhance } from "../../generated/zenstack/enhance";
 import type { NextRequest } from "next/server";
 import { env } from "process";
 

@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "generate-migrate": "zenstack generate && npx prisma migrate dev"
+    "generate-migrate": "zenstack generate --output ./generated/zenstack && npx prisma migrate dev"
   },
   "dependencies": {
     "@prisma/client": "^6.19.3",
